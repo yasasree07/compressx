@@ -15,12 +15,6 @@ CompressX is a web application built with Django that allows users to compress a
 - **Libraries**: zipfile, gzip, shutil, os
 
 ## Folder Structure
-compressx/
-├── compressor/         # App logic
-├── templates/          # HTML files
-├── static/             # CSS, JS
-├── media/              # Uploaded files
-├── manage.py
-└── requirements.txt
+<pre> ``` compressx/ ├── compressor/ │ ├── migrations/ │ ├── __init__.py │ ├── admin.py │ ├── apps.py │ ├── models.py │ ├── tests.py │ └── views.py ├── templates/ │ └── index.html ├── static/ │ └── style.css ├── media/ ├── manage.py ├── requirements.txt └── db.sqlite3 ``` </pre>
 
 
